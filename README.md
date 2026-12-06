@@ -1,5 +1,10 @@
 # Urban Heat Island Hyperlocal Mapping System
 
+## 🌐 Live Deployment
+
+- **Frontend App (Streamlit Cloud):** https://codeorbitai-m9a9nhiwbqk3elue96bzcd.streamlit.app
+- **Backend API & Docs (Render):** https://code-orbit-ai-h96j.onrender.com/docs
+
 ## Problem Statement
 Urban Heat Island (UHI) is the phenomenon where built-up parts of a city become hotter than nearby areas because of dense buildings, limited green cover, impervious surfaces, and trapped heat. This creates real health and infrastructure risks, especially for elderly residents and low-income communities. Municipal corporations often lack a ward-level map showing where these hotspots are concentrated and how they change across seasons.
 
